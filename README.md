@@ -35,11 +35,6 @@ Seorang tech-student yang punya *passion* besar dalam membangun arsitektur *back
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
-### 📈 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=phytagorez&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=FFFFFF" alt="GitHub Stats" />
-</div>
-
 <br>
 
 <div align="center">
